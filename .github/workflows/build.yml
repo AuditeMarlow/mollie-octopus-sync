@@ -36,7 +36,7 @@ jobs:
     runs-on: ${{ matrix.platform }}
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           # On `release: created`, github.ref is already the tag. On
           # `workflow_dispatch`, github.ref is the dispatching branch
