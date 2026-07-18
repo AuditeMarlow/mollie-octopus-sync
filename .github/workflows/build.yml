@@ -43,7 +43,7 @@ jobs:
           # (main), so we explicitly check out the tag the caller named.
           ref: ${{ inputs.tag || github.ref }}
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
